@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07182c"/>
+      <stop offset="55%" stop-color="#040d1b"/>
+      <stop offset="100%" stop-color="#110924"/>
+    </linearGradient>
+    <linearGradient id="cyanGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8cf4ff"/>
+      <stop offset="50%" stop-color="#2ad0ff"/>
+      <stop offset="100%" stop-color="#ffd25e"/>
+    </linearGradient>
+    <linearGradient id="spaceText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#c6ecff"/>
+      <stop offset="100%" stop-color="#5ec8f5"/>
+    </linearGradient>
+    <linearGradient id="smashText" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7ef2ff"/>
+      <stop offset="45%" stop-color="#23c4ff"/>
+      <stop offset="100%" stop-color="#ffaa38"/>
+    </linearGradient>
+    <linearGradient id="rockGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e7a69"/>
+      <stop offset="60%" stop-color="#5a453f"/>
+      <stop offset="100%" stop-color="#2b2022"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Emblem Badge -->
+  <g transform="translate(22, 18)">
+    <polygon points="82,6 146,34 162,98 124,154 44,154 6,98 22,34" fill="url(#bgGrad)" stroke="url(#cyanGold)" stroke-width="3"/>
+    <circle cx="84" cy="84" r="56" fill="none" stroke="#2ad0ff" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="10 6"/>
+
+    <!-- Shattered Asteroid -->
+    <polygon points="54,54 88,42 118,58 124,90 96,112 60,104 44,80" fill="url(#rockGrad)" stroke="#ffb469" stroke-opacity="0.55" stroke-width="1.4"/>
+    <!-- Asteroid Craters & Magma Cracks -->
+    <circle cx="72" cy="70" r="8" fill="#322424"/>
+    <circle cx="98" cy="85" r="6" fill="#2b1e1f"/>
+    <path d="M62 56 L84 74 L112 62 M84 74 L94 104" stroke="#ff8238" stroke-width="2.5" fill="none" filter="url(#glow)"/>
+    <!-- Flying Asteroid Shards -->
+    <polygon points="122,42 138,34 134,52" fill="#8b6b5d" stroke="#ff9d45" stroke-width="1"/>
+    <polygon points="34,56 46,48 44,64" fill="#775a4f"/>
+    <polygon points="118,108 136,114 124,124" fill="#8b6b5d"/>
+
+    <!-- Blasting Interceptor Rocket -->
+    <g transform="translate(84, 82) rotate(-38)">
+      <!-- Plasma Exhaust -->
+      <polygon points="-9,28 0,58 9,28" fill="#37e2ff" filter="url(#glow)"/>
+      <polygon points="-4,28 0,46 4,28" fill="#ffffff"/>
+      <!-- Wings -->
+      <polygon points="-24,18 -6,-4 -6,24" fill="#18324a" stroke="#4ae4ff" stroke-width="1.2"/>
+      <polygon points="24,18 6,-4 6,24" fill="#18324a" stroke="#4ae4ff" stroke-width="1.2"/>
+      <!-- Fuselage -->
+      <path d="M0,-36 L10,-10 L10,26 L-10,26 L-10,-10 Z" fill="#e9f6ff" stroke="#53d6ff" stroke-width="1.2"/>
+      <!-- Cockpit -->
+      <ellipse cx="0" cy="-10" rx="4.5" ry="9" fill="#2ad0ff"/>
+    </g>
+
+    <!-- Impact Starburst -->
+    <path d="M84,26 L88,36 L98,38 L88,42 L84,52 L80,42 L70,38 L80,36 Z" fill="#fff0a6" filter="url(#glow)"/>
+  </g>
+
+  <!-- SPACE SMASH Wordmark -->
+  <g transform="translate(202, 42)">
+    <text x="0" y="54" font-family="Orbitron, Impact, sans-serif" font-weight="900" font-size="56" letter-spacing="4" fill="url(#spaceText)" filter="url(#glow)">SPACE</text>
+    <text x="2" y="114" font-family="Orbitron, Impact, sans-serif" font-weight="900" font-size="60" letter-spacing="3" fill="url(#smashText)" filter="url(#glow)">SMASH</text>
+    <rect x="2" y="128" width="388" height="3" rx="1.5" fill="url(#cyanGold)" opacity="0.85"/>
+    <text x="4" y="148" font-family="Rajdhani, Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="6" fill="#8fd6f2">INFINITE GALACTIC COMBAT · 3D</text>
+  </g>
+</svg>

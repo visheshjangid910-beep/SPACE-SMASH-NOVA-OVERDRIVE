@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Play Space Smash 3D",
+      "type": "shell",
+      "command": "python -c \"import http.server, socketserver, webbrowser, threading; httpd=socketserver.TCPServer(('127.0.0.1', 0), http.server.SimpleHTTPRequestHandler); port=httpd.server_address[1]; url=f'http://127.0.0.1:{port}/index.html'; print('Running at', url); threading.Timer(0.5, lambda: webbrowser.open(url)).start(); httpd.serve_forever()\"",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
